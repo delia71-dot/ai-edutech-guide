@@ -1,0 +1,99 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>성사중학교 | AI·에듀테크 공교육 도입 및 활용 가이드라인</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#122747;font-family:"Pretendard","Malgun Gothic",sans-serif;letter-spacing:-.045em;word-break:keep-all}a{color:inherit;text-decoration:none}header,main,section,footer{width:min(1140px,90%);margin:auto}header,nav,.row,main,footer{display:flex;align-items:center;justify-content:space-between}header{height:82px}header img{width:173px;display:block}nav{gap:40px;font-weight:700}nav a:hover,section a:hover{color:#245bed}.btn,button{display:inline-flex;align-items:center;justify-content:center;gap:14px;border-radius:12px;border:1px solid #cad6eb;background:white;color:#173154;font:inherit;font-weight:700;padding:16px 23px;cursor:pointer}.primary,button[aria-pressed=true]{background:#235ae9;color:white;border-color:#235ae9}.btn:hover,button:hover{box-shadow:0 5px 16px #13378722;transform:translateY(-2px)}header .btn{padding:11px 17px;font-size:14px}
+.hero{background:radial-gradient(ellipse at 72% 70%,#cfe4ff,transparent 55%),linear-gradient(110deg,#f1f7ff,#e4efff);overflow:hidden}main{min-height:545px;padding:52px 0;position:relative}main>div{z-index:1}.art{width:48%;position:absolute;right:0}.tag{font-size:15px;color:#204fbf;font-weight:bold;display:inline-block;background:#dceaff;padding:8px 15px;border-radius:30px}h1{font-size:clamp(40px,4.55vw,66px);letter-spacing:-.075em;line-height:1.22;margin:20px 0}strong{color:#235ae9}p,li{color:#435673;line-height:1.8;font-size:18px}main p{margin:0 0 30px}.actions{display:flex;gap:12px}section{padding:66px 0}h2{font-size:34px;margin:0 0 12px;letter-spacing:-.065em}section p{margin:0}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:30px}article{background:var(--bg);border-radius:22px;padding:26px 21px}article svg{width:42px;height:42px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}h3{font-size:22px;margin:16px 0 8px}article p{font-size:16px}.soft{background:#f6f8fd}.tabs{display:flex;gap:8px}button{padding:12px 24px;border-radius:30px}#panel{background:white;border-radius:22px;margin-top:26px;padding:26px 34px}#panel h3{margin-top:0}li{margin:9px 0}#panel a,.link{font-weight:bold;color:#2054ce}details{border-bottom:1px solid #dce4ef;padding:22px 0}summary{font-size:20px;font-weight:bold;cursor:pointer}details p{margin:16px 0}footer{padding:30px 0;color:#53617b;font-size:14px;border-top:1px solid #ddd}footer img{width:105px}
+@media(max-width:900px){nav{display:none}.cards{grid-template-columns:repeat(2,1fr)}main{min-height:auto;flex-direction:column;text-align:center;padding-bottom:15px}.art{position:static;width:min(90%,430px)}.actions{justify-content:center}.row{align-items:start;flex-direction:column;gap:15px}}
+@media(max-width:560px){header{height:68px}header img{width:139px}header .btn{padding:9px;font-size:12px}h1{font-size:9vw}main p,p,li{font-size:16px}.actions .btn{padding:14px 12px;font-size:14px;gap:6px}section{padding:42px 0}h2{font-size:26px}.cards{gap:10px}article{padding:18px 14px}article:last-child{grid-column:span 2}button{padding:11px 18px}#panel{padding:22px}ul{padding-left:20px}footer{gap:16px}}
+
+body{font-family:"맑은 고딕","Malgun Gothic",sans-serif;color:#252525}
+.btn,button,.tag,article,#panel,details,input[type=search],.result,section a,nav a{border-radius:14px}
+.primary,button[aria-pressed=true]{background:#252525;border-color:#252525;color:white}
+strong,.tag,nav a:hover,section a:hover,#panel a,.link,.btn:not(.primary),p,li{color:#252525}
+.hero{background:linear-gradient(110deg,#faf9f5,#f1f0eb)}.soft,.tag{background:#f6f5f2}
+article{background:#fff;border:1px solid #e7e6e2}article svg{stroke:#252525}
+article,#panel,.btn,details,.result{box-shadow:0 3px 12px #2525250b}
+a,button,summary,.arrow,.result,label{transition:all 220ms ease-out}
+nav{gap:6px}nav a,section a{display:inline-flex;align-items:center;gap:7px;padding:10px 13px;border:1px solid #dededb;background:white}
+.arrow{display:inline-block}a:is(:hover,:focus-visible) .arrow,button:is(:hover,:focus-visible) .arrow,summary:is(:hover,:focus-visible) .arrow{transform:translateX(3px) scale(1.25);font-weight:900}
+:focus-visible{outline:3px solid #252525;outline-offset:4px}
+details{padding:18px 22px;border:1px solid #e6e5e2;margin-top:14px}summary{display:flex;align-items:center;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}details[open] summary .arrow{rotate:90deg}
+ul{padding:0;list-style:none}label{display:flex;align-items:baseline;gap:10px;cursor:pointer}input[type=checkbox]{width:19px;height:19px;accent-color:#252525;flex:none;margin:0;transform:translateY(3px)}label:has(:checked){color:#686868;text-decoration:line-through}
+#count{display:block;font-weight:bold;margin:12px 0}#count.done{animation:confirm 1000ms ease-out}
+@keyframes confirm{from{background:#ffe59c}to{background:transparent}}
+#search{padding-top:48px;padding-bottom:0}input[type=search]{width:100%;padding:16px;font:inherit;border:1px solid #999;background:white;font-size:17px}#results{display:grid;gap:8px}#status{margin:12px 0;font-size:15px}.result{justify-content:space-between;padding:16px}.result span:last-child{flex:none}
+@media(max-width:1000px){nav{display:none}}@media(max-width:560px){button{padding:11px 12px;gap:4px}.btn{gap:4px}.actions .btn{padding:13px 9px}summary{font-size:17px}.tabs{gap:5px}#panel{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:1100px){nav{display:none}} .tag{font-size:14px} #panel a{margin:5px 4px 0 0}#panel label{padding:13px;border:1px solid #ddd;border-radius:14px;align-items:flex-start}#panel label:hover,#panel label:focus-within{border-color:#252525}#panel label:has(:checked){background:#f1f1ee;transition:background 1000ms ease-out}#count{padding:10px 14px;border-radius:14px;background:#f5f5f2}input[type=checkbox]{accent-color:#252525}summary .arrow{flex:none}header img{height:auto} @media(max-width:560px){.tabs{width:100%}.tabs button{flex:1;padding:12px 4px}#panel label{font-size:15px}.tag{font-size:13px}} </style>
+<header><a href="#"><img src="logo-school.jpeg" alt="성사중학교"></a><nav><a href="#values">핵심 가치</a><a href="#roles">대상별 실천 가이드</a><a href="#guide">도입과 활용</a><a href="#search">자료 검색</a></nav><a class="btn primary" href="AI·에듀테크_가이드라인.pdf" download>PDF 다운로드 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a></header>
+<div class="hero"><main><div><span class="tag">성사중학교 · 학생과 학부모를 위한 안내</span>
+<h1>AI는 돕는 도구,<br>생각의 주인은<br>우리 아이</h1>
+<p>AI·에듀테크를 학교와 가정에서 어떻게 쓰면 좋을까요?<br>학생, 교사, 학부모가 함께 지킬 약속을 확인해 보세요.</p>
+<div class="actions"><a class="btn primary" href="#roles">우리 집 AI 약속 ↓</a><a class="btn" target="_blank" href="AI·에듀테크_가이드라인.pdf">원문 보기 ↗</a></div></div>
+<svg class="art" viewBox="0 0 540 450" role="img" aria-label="노란 책을 읽는 AI 로봇과 떠다니는 연필, 말풍선">
+<defs><linearGradient id="w" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".68" stop-color="#f7fbff"/><stop offset="1" stop-color="#b1cbf5"/></linearGradient><linearGradient id="b" x2=".4" y2="1"><stop stop-color="#679cff"/><stop offset="1" stop-color="#1842cb"/></linearGradient><filter id="s" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="1" dy="9" stdDeviation="8" flood-color="#254fa9" flood-opacity=".21"/></filter><path id="star" d="M0-22Q2-2 19 0Q2 3 0 22Q-3 2-19 0Q-2-2 0-22"/></defs>
+<circle cx="277" cy="230" r="191" fill="#fff" opacity=".48"/><ellipse cx="274" cy="411" rx="185" ry="15" fill="#accafa" opacity=".65"/>
+<g filter="url(#s)"><g transform="translate(42 83) rotate(-12)"><path fill="url(#b)" d="M24 0H90Q114 0 114 24V56Q114 80 90 80H76V99L52 80H24Q0 80 0 56V24Q0 0 24 0"/><text x="32" y="56" font-family="Arial" font-weight="bold" font-size="46" fill="white">AI</text></g>
+<g transform="translate(477 133) rotate(31)"><rect width="30" height="130" rx="10" fill="#ff826e"/><path fill="#ffbf32" d="M0 25h30v102H0z"/><path fill="#fff" d="M0 19h30v12H0z"/><path fill="#ffe6bb" d="M0 127h30l-15 34z"/><path fill="#172f64" d="M9 148h12l-6 13z"/><path stroke="#ffe889" stroke-width="7" d="M7 31v96"/></g>
+<rect x="171" y="227" width="207" height="160" rx="78" fill="url(#w)"/>
+<g transform="rotate(6 270 180)"><path stroke="#315ed2" stroke-width="10" d="M270 102V57"/><circle cx="270" cy="52" r="19" fill="url(#b)"/><circle cx="264" cy="46" r="6" fill="#c4e4ff"/>
+<rect x="125" y="143" width="292" height="79" rx="32" fill="url(#b)"/><rect x="145" y="84" width="252" height="184" rx="82" fill="url(#w)"/><rect x="167" y="115" width="208" height="125" rx="55" fill="#122b55" stroke="#ccdef8" stroke-width="6"/>
+<path stroke="#61e5ff" stroke-width="15" stroke-linecap="round" d="M221 163v20m100-20v20"/><path stroke="#8bf1ff" stroke-width="6" fill="none" stroke-linecap="round" d="M257 198q14 16 28 0"/><path stroke="#ff9b9f" stroke-width="8" stroke-linecap="round" d="M199 198h12m120 0h12"/></g>
+<path fill="white" stroke="#d5e1f7" stroke-width="5" d="M132 273Q212 250 272 305Q324 250 413 273L390 375H159Z"/>
+<path fill="#ffce45" stroke="#f4a51b" stroke-width="5" stroke-linejoin="round" d="M120 280Q199 273 272 312Q346 273 424 280L400 390Q335 386 272 415Q210 386 145 390Z"/><path stroke="#efa121" stroke-width="8" d="M272 311v102"/><path fill="#ff795f" d="M347 286l28-5-4 54-13-12-16 16z"/>
+<g fill="url(#w)"><rect x="97" y="310" width="73" height="62" rx="30" transform="rotate(-18 135 340)"/><rect x="374" y="310" width="73" height="62" rx="30" transform="rotate(18 410 340)"/></g></g>
+<use href="#star" x="402" y="66" fill="#ffba26"/><use href="#star" x="68" y="258" fill="#ffb421"/><use href="#star" x="482" y="335" fill="#477af5"/><circle cx="182" cy="48" r="7" fill="#65cdbb"/><circle cx="61" cy="368" r="9" fill="#6095ff"/></svg></main></div>
+<div class="soft"><section id="roles"><div class="row"><h2>우리 학교 AI 실천 약속</h2><div class="tabs"><button>학생</button><button>교사</button><button>학부모</button></div></div><div id="panel" aria-live="polite"></div></section></div>
+<section id="values"><h2>AI 교육의 다섯 가지 핵심 가치</h2><p>새로운 도구를 선택하거나 사용할 때, 다섯 가지 질문을 떠올려 보세요.</p><div class="cards"></div></section>
+<section id="search"><h2><label for="query">가이드라인 주제 검색</label></h2><input id="query" type="search" placeholder="예를 들어 개인정보, 학부모, 생성형 AI" autocomplete="off"><p id="status" role="status"></p><div id="results"></div></section><section id="guide"><h2>학교에서 도입하고 활용하기</h2>
+<details open><summary>우리 학교에 도입하기 전에는 무엇을 확인하나요?</summary><p>먼저 교육 목표에 맞는지 살펴보고 구성원의 의견을 모아 도입 기준을 확인하세요. 학교운영위원회 심의 대상인 학습지원 소프트웨어는 심의를 거쳐 도입을 확정합니다. 개인정보를 처리한다면 수집·이용·제3자 제공에 필요한 사전 동의를 받으세요.</p><a class="link" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=26">단계별 도입 절차 · 26쪽 ↗</a></details>
+<details><summary>학생의 발달 단계에 맞게 수업을 준비하려면요?</summary><p>초등학교, 중학교, 고등학교 중 해당 학교급의 활용 가이드를 찾아보세요. 학생의 연령과 디지털 문해력, 수업 목표를 고려해 활동의 범위를 정하세요.</p><a class="link" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=39">학교급별 맞춤형 활용 가이드 · 39쪽 ↗</a></details>
+<details><summary>생성형 AI를 과제에 어디까지 써도 될까요?</summary><p>과제를 시작하기 전 교사가 안내한 허용 범위를 확인하세요. 예를 들어 아이디어를 얻는 데만 AI를 쓰기로 했다면, 글은 직접 쓰고 어떤 도움을 받았는지 기록하세요. AI가 알려 준 사실은 다른 자료와 대조하세요.</p><a class="link" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=61">생성형 AI의 교육적 활용 가이드 · 61쪽 ↗</a></details></section>
+<footer><span><img src="서울특별시교육청_로고.png" alt="서울특별시교육청" style="display:block;width:145px;margin-bottom:12px">서울특별시교육청 「AI·에듀테크 공교육 도입 및 활용 가이드라인」 v1.0을 바탕으로 재구성한 안내 페이지입니다.</span><img src="서울특별시교육청_AI생성마크.svg" alt="AI 생성 표시"></footer>
+<script>
+const values=[
+['주도성','AI의 답을 그대로 따르기 전에 내 생각을 정리했나요?','#edf4ff','#2862ed','M20 3a17 17 0 1 0 .01 0 M27 13l-4 10-10 4 4-10z'],
+['합목적성','이 도구가 오늘의 학습 목표를 이루는 데 도움이 되나요?','#e6f8f3','#008d76','M21 4a16 16 0 1 0 15 15M20 12a8 8 0 1 0 8 8M20 20L36 4m-7 7V4m0 7h7'],
+['포용성','모든 친구가 소외되지 않고 함께 참여할 수 있나요?','#f3eeff','#8652cf','M20 6a6 6 0 1 0 .1 0M10 34v-3a10 10 0 0 1 20 0v3M10 11a5 5 0 0 0 0 10M30 11a5 5 0 0 1 0 10M3 32q0-8 7-8m27 8q0-8-7-8'],
+['안전성','나와 다른 사람의 개인정보와 저작권을 지켰나요?','#fff2e7','#de651d','M20 3L35 9Q36 30 20 37Q4 30 5 9Z M13 19l5 5 9-10'],
+['투명성','AI가 도운 부분과 내가 한 일을 구분해 설명할 수 있나요?','#fff7db','#bd8100','M3 20Q20-6 37 20Q20 46 3 20Z M20 14a6 6 0 1 0 .1 0']]
+document.querySelector('.cards').innerHTML=values.map(([name,q,b,c,d])=>`<article style="--bg:${b};--ink:${c}"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="${d}"/></svg><h3>${name}</h3><p>${q}</p></article>`).join('')
+const roles=[
+['내 생각을 먼저 쓰고, AI의 답과 비교해요','질문하기 전에 내 예상과 이유를 한 문장으로 적어 보세요.','AI 답변의 근거를 교과서나 믿을 만한 자료에서 찾아보세요.','과제 끝에 AI가 도와준 부분과 내가 직접 고친 부분을 적으세요.'],
+['수업 목표를 먼저 정하고 도구를 골라요','학생이 직접 생각해야 할 활동과 AI가 도와도 되는 활동을 구분하세요.','기기 사용이 어렵거나 접근이 제한된 학생을 위해 다른 참여 방법도 준비하세요.','평가 전에 AI 사용 범위와 사용 내역을 밝히는 방법을 예시로 보여 주세요.'],
+['결과물보다 아이가 생각한 과정을 함께 살펴봐요','아이에게 AI를 켜기 전에 먼저 스스로 문제를 풀어 보도록 격려해 주세요.','“AI를 쓰고 나서 무엇을 새로 알게 됐어?”라고 물어보고 도움받은 부분을 함께 확인하세요.','AI의 답에 편견이 섞이지 않았는지 다른 관점과 비교해 보세요.','서비스 이용 연령과 개인정보 설정을 확인하고 가족이 함께 사용 규칙을 정하세요.','학교의 AI 활용 기준을 읽고 과제에서 AI의 도움을 받은 부분을 밝히도록 격려하세요.']]
+const checked=roles.map(()=>new Set())
+const arrow='<span class="arrow" aria-hidden="true">→</span>'
+const buttons=document.querySelectorAll('button')
+function selectRole(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+const [title,...tips]=roles[i]
+document.querySelector('#panel').innerHTML=`<h3>${title}</h3><output id="count" role="status"></output><ul>${tips.map((t,k)=>'<li><label><input type="checkbox" '+(checked[i].has(k)?"checked":"")+'>'+t+'</label></li>').join('')}</ul><a target="_blank" href="AI·에듀테크_가이드라인.pdf#page=${16+i}">${['학생','교사','학부모'][i]} 실천 원칙 · ${16+i}쪽 ${arrow}</a>${i===2?' <a href="AI·에듀테크_가이드라인.pdf#page=76" target="_blank">가정에서의 AI 활용 · 76쪽 '+arrow+'</a>':""}`
+const count=document.querySelector('#count')
+function update(){const n=checked[i].size;count.textContent=(n===tips.length?'✓ 모두 실천했어요 · ':'실천 완료 ')+n+' / '+tips.length;count.classList.toggle('done',n===tips.length)}
+document.querySelectorAll('#panel input').forEach((box,k)=>box.onchange=()=>{if(box.checked)checked[i].add(k);else checked[i].delete(k);update()});update()}
+buttons.forEach((b,i)=>b.onclick=()=>selectRole(i));selectRole(2)
+const topics=[
+[14,'다섯 가지 핵심 가치','주도성 합목적성 포용성 안전성 투명성'],
+[16,'학생 실천 원칙','과제 출처 개인정보 저작권 사실 확인'],
+[17,'교사 실천 원칙','수업 평가 개인정보 교원'],
+[18,'학부모 실천 원칙','가정 보호자 자녀 이용 연령'],
+[23,'AI·에듀테크 도입 가이드','타당성 학교'],
+[26,'단계별 도입 절차','학교운영위원회 개인정보 동의 심의'],
+[30,'생성형 AI의 안전한 도입','안전성'],
+[39,'학교급별 맞춤형 활용','초등학교 중학교 고등학교 수업'],
+[61,'생성형 AI의 교육적 활용','과제 평가 환각 개인정보 수업'],[76,'학부모를 위한 가정 내 AI 약속','자녀 개인정보 이용 연령 편견 가족']]
+const query=document.querySelector('#query')
+const normalize=s=>s.toLowerCase().replace(/[ ·]/g,'')
+query.oninput=()=>{const q=normalize(query.value)
+const matches=q?topics.filter(t=>normalize(t.join(' ')).includes(q)):[]
+document.querySelector('#status').textContent=q?(matches.length?'검색 결과 '+matches.length+'건':'일치하는 주제가 없습니다. 다른 검색어를 입력해 보세요.'):'주요 주제 10개에서 검색합니다.'
+document.querySelector('#results').innerHTML=matches.map(([page,title])=>`<a class="result" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=${page}"><span>${title}</span><span>${page}쪽 원문 ${arrow}</span></a>`).join('')}
+query.oninput()
+document.querySelectorAll('nav a,summary,details a,.actions a,header .btn').forEach(el=>{el.innerHTML=el.innerHTML.replace(/[↓↗]/g,'')+arrow})
+buttons.forEach(b=>b.insertAdjacentHTML('beforeend',arrow))
+
+document.querySelector('#search').addEventListener('keydown',e=>{
+const links=[query,...document.querySelectorAll('.result')],k=links.indexOf(e.target)
+if(e.key==='Escape'){query.value='';query.oninput();query.focus()}
+if(k>=0&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();links[Math.max(0,Math.min(links.length-1,k+(e.key==='ArrowDown'?1:-1)))].focus()}
+})
+</script></html>
