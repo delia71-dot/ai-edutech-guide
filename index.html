@@ -23,7 +23,43 @@ ul{padding:0;list-style:none}label{display:flex;align-items:baseline;gap:10px;cu
 #search{padding-top:48px;padding-bottom:0}input[type=search]{width:100%;padding:16px;font:inherit;border:1px solid #999;background:white;font-size:17px}#results{display:grid;gap:8px}#status{margin:12px 0;font-size:15px}.result{justify-content:space-between;padding:16px}.result span:last-child{flex:none}
 @media(max-width:1000px){nav{display:none}}@media(max-width:560px){button{padding:11px 12px;gap:4px}.btn{gap:4px}.actions .btn{padding:13px 9px}summary{font-size:17px}.tabs{gap:5px}#panel{padding:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-@media(max-width:1100px){nav{display:none}} .tag{font-size:14px} #panel a{margin:5px 4px 0 0}#panel label{padding:13px;border:1px solid #ddd;border-radius:14px;align-items:flex-start}#panel label:hover,#panel label:focus-within{border-color:#252525}#panel label:has(:checked){background:#f1f1ee;transition:background 1000ms ease-out}#count{padding:10px 14px;border-radius:14px;background:#f5f5f2}input[type=checkbox]{accent-color:#252525}summary .arrow{flex:none}header img{height:auto} @media(max-width:560px){.tabs{width:100%}.tabs button{flex:1;padding:12px 4px}#panel label{font-size:15px}.tag{font-size:13px}} </style>
+@media(max-width:1100px){nav{display:none}} .tag{font-size:14px} #panel a{margin:5px 4px 0 0}#panel label{padding:13px;border:1px solid #ddd;border-radius:14px;align-items:flex-start}#panel label:hover,#panel label:focus-within{border-color:#252525}#panel label:has(:checked){background:#f1f1ee;transition:background 1000ms ease-out}#count{padding:10px 14px;border-radius:14px;background:#f5f5f2}input[type=checkbox]{accent-color:#252525}summary .arrow{flex:none}header img{height:auto} @media(max-width:560px){.tabs{width:100%}.tabs button{flex:1;padding:12px 4px}#panel label{font-size:15px}.tag{font-size:13px}} </style><style>
+#roles .tabs button{gap:8px;color:#252525;padding:13px 21px;border-color:#d6d8d3}
+#roles .tabs button[aria-pressed=true]{color:white;background:#252525}
+#roles .pointer{width:19px;height:19px;transition:transform 220ms ease-out}
+#roles button:is(:focus-visible,:hover) .pointer{transform:rotate(-12deg) scale(1.2)}
+#roles button.finished .pointer{display:none}
+#roles button.finished:after{content:"✓";color:#14714c;font-size:17px}
+#roles button.finished[aria-pressed=true]:after{color:#a8f2bd}
+#roles #panel label:has(:checked){background:#e2f6e9;border-color:#86c9a5;color:#135739;text-decoration:none}
+#roles input{accent-color:#16764b}
+#roles #panel label{line-height:1.55;align-items:flex-start}
+#roles #panel input{margin-top:2px}
+#roles #count.done{color:#135739;background:#e2f6e9}
+#roles .garden{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:23px 30px;background:#f0f7ed;border:1px solid #d7e5d3;border-radius:14px;margin:22px 0 0;color:#204f38}
+#roles .garden b{font-size:21px;display:block}
+#roles .garden small{display:block;font-size:15px;margin-top:6px;line-height:1.55}
+#roles .levels{display:flex;gap:26px}
+#roles .stage{position:relative;text-align:center;min-width:70px;font-size:14px;font-weight:700;color:#57605a}
+#roles .stage i{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 6px;font:30px "Segoe UI Emoji",sans-serif;background:white;border:2px solid #d9e1d7;border-radius:50%;filter:grayscale(1)}
+#roles .stage + .stage:before{content:"";position:absolute;top:26px;right:calc(50% + 26px);width:44px;border-top:2px dashed #becdbb}
+#roles .earned i{filter:none;border-color:#328454;background:#fff}
+#roles .earned{color:#18613b}
+#roles .earned + .earned:before{border-top:3px solid #328454}
+#roles .current i{box-shadow:0 0 0 5px #c8e8cc}
+#roles .rise i{animation:growPlant 1000ms ease-out}
+#roles .rise:after{content:"✦";position:absolute;right:0;top:0;color:#bb7100;animation:shinePlant 1000ms ease-out forwards}
+@keyframes growPlant{0%{transform:scale(.65)}35%{transform:scale(1.25) rotate(-8deg)}65%{transform:scale(.94) rotate(4deg)}100%{transform:scale(1)}}
+@keyframes shinePlant{0%{opacity:0}35%{opacity:1;transform:translateY(-8px) scale(1.5)}100%{opacity:0;transform:translateY(-20px)}}
+@media(max-width:780px){#roles .garden{flex-direction:column;text-align:center;padding:20px 10px}#roles .tabs button{padding:12px 6px;gap:5px}#roles .levels{gap:18px}#roles .stage + .stage:before{width:36px}#roles .tabs{width:100%}#roles .tabs button{flex:1}}
+@media(prefers-reduced-motion:reduce){#roles .rise:after{display:none}}
+#roles .garden{flex-direction:column;justify-content:center;text-align:center;padding:20px 12px;gap:13px}
+#roles .garden [role=status]{order:2}
+#roles .garden:not(.complete) [role=status]{position:absolute;width:1px;height:1px;overflow:hidden}
+#roles .garden b{line-height:1.45}
+#roles .stage i{margin-bottom:0}
+#roles .garden.complete [role=status]{animation:cheer 1000ms ease-out}
+@keyframes cheer{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}</style>
 <header><a href="#"><img src="logo-school.jpeg" alt="성사중학교"></a><nav><a href="#values">핵심 가치</a><a href="#roles">대상별 실천 가이드</a><a href="#guide">도입과 활용</a><a href="#search">자료 검색</a></nav><a class="btn primary" href="AI·에듀테크_가이드라인.pdf" download>PDF 다운로드 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a></header>
 <div class="hero"><main><div><span class="tag">성사중학교 · 학생과 학부모를 위한 안내</span>
 <h1>AI는 돕는 도구,<br>생각의 주인은<br>우리 아이</h1>
@@ -42,7 +78,7 @@ ul{padding:0;list-style:none}label{display:flex;align-items:baseline;gap:10px;cu
 <path fill="#ffce45" stroke="#f4a51b" stroke-width="5" stroke-linejoin="round" d="M120 280Q199 273 272 312Q346 273 424 280L400 390Q335 386 272 415Q210 386 145 390Z"/><path stroke="#efa121" stroke-width="8" d="M272 311v102"/><path fill="#ff795f" d="M347 286l28-5-4 54-13-12-16 16z"/>
 <g fill="url(#w)"><rect x="97" y="310" width="73" height="62" rx="30" transform="rotate(-18 135 340)"/><rect x="374" y="310" width="73" height="62" rx="30" transform="rotate(18 410 340)"/></g></g>
 <use href="#star" x="402" y="66" fill="#ffba26"/><use href="#star" x="68" y="258" fill="#ffb421"/><use href="#star" x="482" y="335" fill="#477af5"/><circle cx="182" cy="48" r="7" fill="#65cdbb"/><circle cx="61" cy="368" r="9" fill="#6095ff"/></svg></main></div>
-<section id="search"><h2><label for="query">가이드라인 주제 검색</label></h2><input id="query" type="search" placeholder="예를 들어 개인정보, 학부모, 생성형 AI" autocomplete="off"><p id="status" role="status"></p><div id="results"></div></section><div class="soft"><section id="roles"><div class="row"><h2>우리 학교 AI 실천 약속</h2><div class="tabs"><button>학생</button><button>교사</button><button>학부모</button></div></div><div id="panel" aria-live="polite"></div></section></div>
+<section id="search"><h2><label for="query">가이드라인 주제 검색</label></h2><input id="query" type="search" placeholder="예를 들어 개인정보, 학부모, 생성형 AI" autocomplete="off"><p id="status" role="status"></p><div id="results"></div></section><div class="soft"><section id="roles"><div class="row"><h2>우리 학교 AI 실천 약속</h2><div class="tabs"><button>학생</button><button>교사</button><button>학부모</button></div></div><div class="garden"><div role="status" aria-live="polite"><b id="growth"></b><small id="growthHint"></small></div><div class="levels" role="img"><div class="stage"><i aria-hidden="true">🌱</i></div><div class="stage"><i aria-hidden="true">🌿</i></div><div class="stage"><i aria-hidden="true">🌸</i></div></div></div><div id="panel" aria-live="polite"></div></section></div>
 <section id="values"><h2>AI 교육의 다섯 가지 핵심 가치</h2><p>새로운 도구를 선택하거나 사용할 때, 다섯 가지 질문을 떠올려 보세요.</p><div class="cards"></div></section>
 <section id="guide"><h2>학교에서 도입하고 활용하기</h2>
 <details open><summary>우리 학교에 도입하기 전에는 무엇을 확인하나요?</summary><p>먼저 교육 목표에 맞는지 살펴보고 구성원의 의견을 모아 도입 기준을 확인하세요. 학교운영위원회 심의 대상인 학습지원 소프트웨어는 심의를 거쳐 도입을 확정합니다. 개인정보를 처리한다면 수집·이용·제3자 제공에 필요한 사전 동의를 받으세요.</p><a class="link" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=26">단계별 도입 절차 · 26쪽 ↗</a></details>
@@ -64,11 +100,30 @@ const roles=[
 const checked=roles.map(()=>new Set())
 const arrow='<span class="arrow" aria-hidden="true">→</span>'
 const buttons=document.querySelectorAll('button')
+let level=0
+function grow(){
+ const complete=checked.map((s,j)=>s.size===roles[j].length-1)
+ const next=complete.filter(Boolean).length
+ buttons.forEach((b,j)=>{
+ b.classList.toggle('finished',complete[j])
+ b.setAttribute('aria-label',['학생','교사','학부모'][j]+(complete[j]?' 실천 완료':' 실천 약속'))
+ })
+ document.querySelectorAll('#roles .stage').forEach((s,j)=>{
+ s.classList.toggle('earned',j<next)
+ s.classList.toggle('current',j===next-1)
+ s.classList.toggle('rise',next>level&&j===next-1)
+ })
+ document.querySelector('.garden').classList.toggle('complete',next===3)
+ document.querySelector('.levels').setAttribute('aria-label','완료한 역할 '+next+'개, 전체 3개')
+ document.querySelector('#growth').textContent=next===3?'모두 해냈어요! 우리 학교의 AI 약속이 활짝 피었어요.':''
+ document.querySelector('#growthHint').textContent=next===3?'서로의 입장에서 생각해 본 여러분을 응원해요. 오늘부터 작은 약속 하나씩 함께 지켜요!':''
+ level=next
+}
 function selectRole(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
 const [title,...tips]=roles[i]
 document.querySelector('#panel').innerHTML=`<h3>${title}</h3><output id="count" role="status"></output><ul>${tips.map((t,k)=>'<li><label><input type="checkbox" '+(checked[i].has(k)?"checked":"")+'>'+t+'</label></li>').join('')}</ul><a target="_blank" href="AI·에듀테크_가이드라인.pdf#page=${16+i}">${['학생','교사','학부모'][i]} 실천 원칙 · ${16+i}쪽 ${arrow}</a>${i===2?' <a href="AI·에듀테크_가이드라인.pdf#page=76" target="_blank">가정에서의 AI 활용 · 76쪽 '+arrow+'</a>':""}`
 const count=document.querySelector('#count')
-function update(){const n=checked[i].size;count.textContent=(n===tips.length?'✓ 모두 실천했어요 · ':'실천 완료 ')+n+' / '+tips.length;count.classList.toggle('done',n===tips.length)}
+function update(){grow();const n=checked[i].size;count.textContent=(n===tips.length?'✓ 모두 실천했어요 · ':'실천 완료 ')+n+' / '+tips.length;count.classList.toggle('done',n===tips.length)}
 document.querySelectorAll('#panel input').forEach((box,k)=>box.onchange=()=>{if(box.checked)checked[i].add(k);else checked[i].delete(k);update()});update()}
 buttons.forEach((b,i)=>b.onclick=()=>selectRole(i));selectRole(2)
 const topics=[
@@ -89,7 +144,7 @@ document.querySelector('#status').textContent=q?(matches.length?'검색 결과 '
 document.querySelector('#results').innerHTML=matches.map(([page,title])=>`<a class="result" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=${page}"><span>${title}</span><span>${page}쪽 원문 ${arrow}</span></a>`).join('')}
 query.oninput()
 document.querySelectorAll('nav a,summary,details a,.actions a,header .btn').forEach(el=>{el.innerHTML=el.innerHTML.replace(/[↓↗]/g,'')+arrow})
-buttons.forEach(b=>b.insertAdjacentHTML('beforeend',arrow))
+buttons.forEach(b=>b.insertAdjacentHTML('beforeend','<svg class="pointer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 8l5 14 2.3-6.7L22 13Z" fill="currentColor"/><path d="M7 2v2M2 7h2M3 3l1.6 1.6M12 3l-1.5 1.5M3 12l1.5-1.5"/></svg>'))
 
 document.querySelector('#search').addEventListener('keydown',e=>{
 const links=[query,...document.querySelectorAll('.result')],k=links.indexOf(e.target)
