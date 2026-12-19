@@ -59,7 +59,84 @@ ul{padding:0;list-style:none}label{display:flex;align-items:baseline;gap:10px;cu
 #roles .garden b{line-height:1.45}
 #roles .stage i{margin-bottom:0}
 #roles .garden.complete [role=status]{animation:cheer 1000ms ease-out}
-@keyframes cheer{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}</style>
+@keyframes cheer{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}/* Responsive layout for touch screens and narrow windows */
+summary .arrow{display:inline-grid;place-items:center;width:1.4em;height:1.4em;line-height:1;margin-right:5px}
+summary::-webkit-details-marker{display:none}
+@media(max-width:1200px){
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+header,main,section,footer{width:92%;max-width:1140px}
+header,.actions,nav{flex-wrap:wrap} #roles .row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px} #roles .tabs{width:100%} a,button,summary,label,.result{transition-property:color,background-color,box-shadow,border-color,transform}
+header{height:auto;min-height:76px;padding:12px 0;gap:10px}
+header img{max-width:100%;height:auto}
+header .btn,button,.btn,section a,summary{min-height:44px}
+main>div,.row>*,.tabs button,.result span,footer span,.cards article{min-width:0}
+p,li,h1,h2,h3,summary,footer,section a,label,.tag{overflow-wrap:anywhere;line-break:strict}
+#roles .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:100%}
+#roles .tabs button{white-space:nowrap;min-height:48px;padding:12px clamp(5px,1.6vw,20px)}
+#roles .pointer{flex:none}
+#roles #panel input{width:21px;height:21px;transform:none;align-self:flex-start}
+#roles #panel label{line-height:1.65}
+#panel a,.result{max-width:100%;line-height:1.55}
+#panel a{margin-right:0}
+#query{min-width:0;font-size:16px}
+#search{padding-bottom:24px}
+#roles .levels{max-width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:288px;gap:0}
+#roles .stage{min-width:0}
+#roles .stage+.stage:before{width:calc(100% - 52px)}
+footer{gap:24px;line-height:1.7}
+footer>img{flex:none;max-width:100%}
+}
+@media(min-width:901px) and (max-width:1200px){
+main{display:grid;grid-template-columns:54% 46%;min-height:0}
+.art{position:static;width:100%;height:auto}
+main p{font-size:17px}
+.actions .btn{padding:14px 16px}
+.cards{gap:10px}article{padding:20px 14px}
+}
+@media(max-width:900px){
+main{padding-top:36px}main>div{width:100%}
+.art{height:auto;width:min(80%,350px);margin-top:15px}
+section{padding:40px 0}
+#roles .tabs{width:100%}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards article:last-child{grid-column:1/-1}
+#panel{padding:20px;margin-top:16px}
+#roles .garden{margin-top:16px}
+}
+@media(max-width:600px){
+header{min-height:66px;gap:6px}header img{width:clamp(112px,36vw,154px)}
+header .btn{padding:10px 9px;font-size:13px;gap:5px}
+header .btn .arrow{display:none}
+main{padding-top:28px}main p{font-size:16px}
+
+main p{margin-bottom:20px}
+.actions{gap:8px}.actions .btn{font-size:14px;padding:12px 10px;gap:5px}
+.art{width:min(76%,300px)}
+h2{font-size:clamp(23px,6.5vw,28px)}
+h3{font-size:20px;line-height:1.45}
+section,#search{padding-top:32px}
+#roles .row{gap:6px}
+#roles .tabs{gap:5px}#roles .tabs button{font-size:15px;padding:10px 3px;gap:4px}
+#roles .garden{padding:16px 8px}
+#roles .garden b{font-size:18px}
+#panel{padding:15px}
+#roles #panel label{padding:12px 10px;gap:9px;font-size:16px}
+#panel a,.result{font-size:15px;padding:12px 10px}
+.result{flex-wrap:wrap;gap:5px 10px}
+details{padding:12px 14px}summary{gap:6px;line-height:1.5;font-size:17px}
+footer{flex-direction:column;align-items:flex-start;gap:14px;padding:24px 0}
+}
+@media(max-width:359px){
+.cards{grid-template-columns:1fr}
+#roles .tabs button{font-size:14px}
+#roles .pointer{width:16px;height:16px}
+.actions{display:grid;grid-template-columns:1fr}
+}
+@media(max-height:500px) and (min-width:560px) and (max-width:900px){
+main{display:grid;grid-template-columns:62% 38%;text-align:left;padding:22px 0}
+.art{width:100%;margin:0}h1{font-size:clamp(30px,5vw,40px);margin:12px 0}
+main p{font-size:15px;margin-bottom:14px}.actions{justify-content:flex-start;gap:8px}.actions .btn{font-size:14px;padding:11px 9px}
+}</style>
 <header><a href="#"><img src="logo-school.jpeg" alt="성사중학교"></a><nav><a href="#values">핵심 가치</a><a href="#roles">대상별 실천 가이드</a><a href="#guide">도입과 활용</a><a href="#search">자료 검색</a></nav><a class="btn primary" href="AI·에듀테크_가이드라인.pdf" download>PDF 다운로드 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a></header>
 <div class="hero"><main><div><span class="tag">성사중학교 · 학생과 학부모를 위한 안내</span>
 <h1>AI는 돕는 도구,<br>생각의 주인은<br>우리 아이</h1>
@@ -78,7 +155,7 @@ ul{padding:0;list-style:none}label{display:flex;align-items:baseline;gap:10px;cu
 <path fill="#ffce45" stroke="#f4a51b" stroke-width="5" stroke-linejoin="round" d="M120 280Q199 273 272 312Q346 273 424 280L400 390Q335 386 272 415Q210 386 145 390Z"/><path stroke="#efa121" stroke-width="8" d="M272 311v102"/><path fill="#ff795f" d="M347 286l28-5-4 54-13-12-16 16z"/>
 <g fill="url(#w)"><rect x="97" y="310" width="73" height="62" rx="30" transform="rotate(-18 135 340)"/><rect x="374" y="310" width="73" height="62" rx="30" transform="rotate(18 410 340)"/></g></g>
 <use href="#star" x="402" y="66" fill="#ffba26"/><use href="#star" x="68" y="258" fill="#ffb421"/><use href="#star" x="482" y="335" fill="#477af5"/><circle cx="182" cy="48" r="7" fill="#65cdbb"/><circle cx="61" cy="368" r="9" fill="#6095ff"/></svg></main></div>
-<section id="search"><h2><label for="query">가이드라인 주제 검색</label></h2><input id="query" type="search" placeholder="예를 들어 개인정보, 학부모, 생성형 AI" autocomplete="off"><p id="status" role="status"></p><div id="results"></div></section><div class="soft"><section id="roles"><div class="row"><h2>우리 학교 AI 실천 약속</h2><div class="tabs"><button>학생</button><button>교사</button><button>학부모</button></div></div><div class="garden"><div role="status" aria-live="polite"><b id="growth"></b><small id="growthHint"></small></div><div class="levels" role="img"><div class="stage"><i aria-hidden="true">🌱</i></div><div class="stage"><i aria-hidden="true">🌿</i></div><div class="stage"><i aria-hidden="true">🌸</i></div></div></div><div id="panel" aria-live="polite"></div></section></div>
+<section id="search"><h2><label for="query">가이드라인 주제 검색</label></h2><input id="query" type="search" placeholder="예: 개인정보, 학부모, 생성형 AI" autocomplete="off"><p id="status" role="status"></p><div id="results"></div></section><div class="soft"><section id="roles"><div class="row"><h2>우리 학교 AI 실천 약속</h2><div class="tabs"><button>학생</button><button>교사</button><button>학부모</button></div></div><div class="garden"><div role="status" aria-live="polite"><b id="growth"></b><small id="growthHint"></small></div><div class="levels" role="img"><div class="stage"><i aria-hidden="true">🌱</i></div><div class="stage"><i aria-hidden="true">🌿</i></div><div class="stage"><i aria-hidden="true">🌸</i></div></div></div><div id="panel" aria-live="polite"></div></section></div>
 <section id="values"><h2>AI 교육의 다섯 가지 핵심 가치</h2><p>새로운 도구를 선택하거나 사용할 때, 다섯 가지 질문을 떠올려 보세요.</p><div class="cards"></div></section>
 <section id="guide"><h2>학교에서 도입하고 활용하기</h2>
 <details open><summary>우리 학교에 도입하기 전에는 무엇을 확인하나요?</summary><p>먼저 교육 목표에 맞는지 살펴보고 구성원의 의견을 모아 도입 기준을 확인하세요. 학교운영위원회 심의 대상인 학습지원 소프트웨어는 심의를 거쳐 도입을 확정합니다. 개인정보를 처리한다면 수집·이용·제3자 제공에 필요한 사전 동의를 받으세요.</p><a class="link" target="_blank" href="AI·에듀테크_가이드라인.pdf#page=26">단계별 도입 절차 · 26쪽 ↗</a></details>
